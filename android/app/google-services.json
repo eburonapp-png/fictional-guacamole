@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "156679605895",
+    "project_id": "intelli-chat-ffxki7",
+    "storage_bucket": "intelli-chat-ffxki7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:156679605895:android:02b84d1d1bf64f8f99f222",
+        "android_client_info": {
+          "package_name": "ai.beatrice.eburon"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "156679605895-adctfitjjgll19qeh8uor5b08dv91fnk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "ai.beatrice.eburon",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "156679605895-g573rpnqpesnhc3da7gne4sa8dvv8ov6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7vhe_AwrppAMGR-aR19Wr6ZQvLO5vN0Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "156679605895-g573rpnqpesnhc3da7gne4sa8dvv8ov6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "156679605895-oj840h5j6od09egh0s15lfqdnk49nnrv.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "ai.beatrice.eburon"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
